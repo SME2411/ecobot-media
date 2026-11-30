@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0}body{width:1080px;height:1920px;overflow:hidden;background:radial-gradient(circle at 50% 45%,#5a3a22,#2a1a10 55%,#120a05);display:flex;align-items:center;justify-content:center}
+.c{width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,#f6ecd8,#e2d2b4);border:34px solid #3b2414;box-shadow:0 30px 120px rgba(0,0,0,.7),inset 0 0 40px rgba(0,0,0,.25);position:relative}
+.tk{position:absolute;left:50%;top:50%;width:10px;height:50px;background:#2b1b10;margin-left:-5px}
+.h,.m{position:absolute;left:50%;bottom:50%;background:#1b120b;border-radius:10px;transform-origin:50% 100%}
+.h{width:24px;height:210px;margin-left:-12px;transform:rotate(207.5deg);animation:hh 1.6s ease-out .3s both}
+.m{width:14px;height:320px;margin-left:-7px;transform:rotate(-30deg);animation:mm 1.6s cubic-bezier(.3,0,.2,1.15) .3s both}
+.dot{position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:#1b120b}
+@keyframes mm{from{transform:rotate(-30deg)}to{transform:rotate(0)}}
+@keyframes hh{from{transform:rotate(207.5deg)}to{transform:rotate(210deg)}}
+</style></head><body><div class="c" id="c"><div class="h"></div><div class="m"></div><div class="dot"></div></div>
+<script>const c=document.getElementById('c');for(let i=0;i<12;i++){const d=document.createElement('div');d.className='tk';d.style.transform=`rotate(${i*30}deg) translateY(-360px)`;c.appendChild(d)}</script>
+</body></html>

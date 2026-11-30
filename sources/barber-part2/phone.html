@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:NA;src:url(noto-sans-armenian-armenian-400-normal.woff2);font-weight:400}
+@font-face{font-family:NA;src:url(noto-sans-armenian-armenian-600-normal.woff2);font-weight:600}
+@font-face{font-family:NA;src:url(noto-sans-armenian-armenian-700-normal.woff2);font-weight:700}
+@font-face{font-family:NA;src:url(noto-sans-armenian-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:NA;src:url(noto-sans-armenian-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:NA;src:url(noto-sans-armenian-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#0E1621;font-family:NA,sans-serif;color:#fff;overflow:hidden;position:relative}
+.status{height:90px;display:flex;justify-content:space-between;align-items:center;padding:0 60px;font-size:38px;font-weight:600}
+.head{height:150px;background:#17212B;display:flex;align-items:center;padding:0 40px;gap:30px}
+.head img{width:100px;height:100px;border-radius:50%}
+.head .n{font-size:44px;font-weight:600}.head .s{font-size:32px;color:#6C7883}
+.chat{position:absolute;top:240px;bottom:150px;left:0;right:0;padding:40px;display:flex;flex-direction:column;justify-content:flex-end;gap:26px;
+background:radial-gradient(circle at 30% 20%,#13263a,#0E1621 70%)}
+.b{max-width:800px;padding:26px 34px;border-radius:34px;font-size:40px;line-height:1.35}
+.bot{background:#182533;align-self:flex-start;border-bottom-left-radius:10px}
+.me{background:#2B5278;align-self:flex-end;border-bottom-right-radius:10px}
+.t{display:block;text-align:right;font-size:28px;color:#8aa0b5;margin-top:6px}
+.ok{background:#182533;border:4px solid #19C8FF;box-shadow:0 0 60px rgba(25,200,255,.45);font-size:46px;font-weight:600;animation:glow 1.2s ease-in-out .3s 2 alternate both}
+.ok .big{display:block;font-size:84px;font-weight:700;color:#19C8FF;margin:8px 0}
+@keyframes glow{from{box-shadow:0 0 20px rgba(25,200,255,.2);transform:scale(1)}to{box-shadow:0 0 90px rgba(25,200,255,.7);transform:scale(1.03)}}
+.input{position:absolute;bottom:0;left:0;right:0;height:150px;background:#17212B;display:flex;align-items:center;padding:0 50px;color:#6C7883;font-size:38px}
+</style></head><body>
+<div class="status"><span>18:59</span><span style="font-size:32px">5G ▮▮▮ 82%</span></div>
+<div class="head"><img src="ecobot-avatar.png"><div><div class="n">EcoBot · Barbershop</div><div class="s">bot</div></div></div>
+<div class="chat">
+<div class="b bot">Ընտրեք ծառայությունը։<span class="t">12:14</span></div>
+<div class="b me">✂️ Տղամարդու սանրվածք<span class="t">12:14</span></div>
+<div class="b bot">Ընտրեք ժամը։<span class="t">12:15</span></div>
+<div class="b me">19:00<span class="t">12:15</span></div>
+<div class="b ok">✅ Դուք գրանցված եք<span class="big">Այսօր, 19:00</span>Տղամարդու սանրվածք<span class="t">12:15</span></div>
+</div>
+<div class="input">Message</div>
+</body></html>
